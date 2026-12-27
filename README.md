@@ -1,4 +1,6 @@
-# GPT-2
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="GPT-2 — Train, generate and inspect text">
+</h1>
 
 A minimal GPT-2 implementation from scratch, featuring a FastAPI backend for text generation and training, paired with a modern React + TypeScript frontend for an interactive experience.
 <p align="center">
