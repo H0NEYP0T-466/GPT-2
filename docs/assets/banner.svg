@@ -1,11 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d"><title id="t">GPT-2</title><desc id="d">A sculptural stack of glass-like pages represents the layered language model.</desc>
-<defs><linearGradient id="wall" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#e4e7f1"/><stop offset=".64" stop-color="#f6f2ff"/><stop offset="1" stop-color="#c5b7e5"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#faf5ff" stop-opacity=".85"/><stop offset=".45" stop-color="#aa8ae0" stop-opacity=".65"/><stop offset="1" stop-color="#5146a9" stop-opacity=".8"/></linearGradient><linearGradient id="edge"><stop stop-color="#7c6ac4"/><stop offset="1" stop-color="#d6c2f9"/></linearGradient><g id="slab"><path d="M0 0L170 -70 322 0 153 73Z" fill="url(#glass)" stroke="#f9f4ff" stroke-width="1.2"/><path d="M0 0L153 73V85L0 13Z" fill="#8672c3" opacity=".74"/><path d="M153 73L322 0V13L153 85Z" fill="url(#edge)"/><path d="M27 1L158 -53 292 1 155 59Z" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="1.4"/></g><clipPath id="clip"><rect width="1200" height="300" rx="18"/></clipPath></defs>
-<rect width="1200" height="300" rx="18" fill="url(#wall)"/>
-<g clip-path="url(#clip)"><path d="M-20 266Q475 116 1200 220V300H0Z" fill="#d8d0ea" opacity=".75"/><ellipse cx="930" cy="263" rx="220" ry="22" fill="#342767" opacity=".13"/>
-<g transform="translate(788 233) scale(.78)"><use href="#slab" transform="translate(0 0)"/><use href="#slab" transform="translate(0 -20)"/><use href="#slab" transform="translate(0 -40)"/><use href="#slab" transform="translate(0 -60)"/><use href="#slab" transform="translate(0 -80)"/><use href="#slab" transform="translate(0 -100)"/><use href="#slab" transform="translate(0 -120)"/><use href="#slab" transform="translate(0 -140)"/><use href="#slab" transform="translate(0 -160)"/><use href="#slab" transform="translate(0 -180)"/><use href="#slab" transform="translate(0 -200)"/><use href="#slab" transform="translate(0 -220)"/></g>
-<path d="M777 40L1058 42M777 44L1058 46" stroke="#fffdff" stroke-opacity=".2"/>
-<path d="M1065 66l6 23 23 6-23 6-6 23-6-23-23-6 23-6z" fill="#ffffff" opacity=".85"/>
-</g>
-<text x="76" y="175" font-family="Arial,sans-serif" font-size="124" letter-spacing="-8" font-weight="800" fill="#2d224c">GPT-2</text>
-<text x="85" y="222" font-family="Arial,sans-serif" font-size="29" fill="#5b4e85">Language modeling from scratch</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">GPT-2</title>
+  <desc id="d">In a causal mask, a token can attend to itself and previous tokens. Future positions remain dark.</desc>
+  <path fill="#1c102a" d="M0 0h1200v300H0z"/>
+  <g font-family="Arial, sans-serif">
+    <text x="50" y="161" font-size="149" font-weight="bold" fill="#ffdf96" letter-spacing="-6">GPT-2</text>
+    <text x="60" y="226" font-size="34" fill="#fff2e2">12 layers · 12 heads · 768 dimensions</text>
+  </g>
+  <g transform="translate(747 27)">
+    <path fill="#352344" d="M0 0h245v245H0z"/>
+    <path fill="#b46fee" d="M0 0h49v49h49v49h49v49h49v49h49v49H0z"/>
+    <path fill="#ffb663" d="M0 0h49v49H0zM49 49h49v49H49zM98 98h49v49H98zM147 147h49v49h-49zM196 196h49v49h-49z"/>
+    <path stroke="#1c102a" stroke-width="6" d="M49 0v245M98 0v245M147 0v245M196 0v245M0 49h245M0 98h245M0 147h245M0 196h245"/>
+    <path stroke="#ffdf96" stroke-width="4" fill="none" d="M262 220h87l-15-15m15 15-15 15"/>
+    <text x="265" y="188" font-family="monospace" font-size="24" fill="#ffdf96">next</text>
+  </g>
 </svg>
